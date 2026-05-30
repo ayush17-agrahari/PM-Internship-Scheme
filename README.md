@@ -1,73 +1,86 @@
-# Welcome to your Lovable project
+# Scheme Shine
 
-## Project info
+## Overview
 
-**URL**: https://lovable.dev/projects/6cbc541d-ea5a-411f-8592-846e2b3bf17e
+Scheme Shine is a web application designed to help users discover and explore various government schemes and welfare programs in an easy and user-friendly manner. The platform provides organized information, search functionality, and an intuitive interface to improve accessibility to scheme-related information.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+* Search and browse government schemes
+* User-friendly and responsive interface
+* Fast performance using React and Vite
+* Mobile-friendly design
+* Organized scheme categorization
+* Modern UI built with Tailwind CSS
 
-**Use Lovable**
+## Technologies Used
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/6cbc541d-ea5a-411f-8592-846e2b3bf17e) and start prompting.
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+* shadcn/ui
 
-Changes made via Lovable will be committed automatically to this repo.
+## Installation
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* Node.js
+* npm
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Steps to Run Locally
 
-Follow these steps:
+1. Clone the repository:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+```bash
+git clone <repository-url>
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+2. Navigate to the project directory:
 
-# Step 3: Install the necessary dependencies.
-npm i
+```bash
+cd scheme-shine
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+5. Open the application in your browser:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```text
+http://localhost:5173
+```
 
-**Use GitHub Codespaces**
+## Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```text
+src/
+├── components/
+├── pages/
+├── hooks/
+├── App.tsx
+├── main.tsx
 
-## What technologies are used for this project?
+public/
+```
 
-This project is built with:
+## Future Enhancements
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* User authentication
+* Personalized scheme recommendations
+* Advanced filtering options
+* Multi-language support
+* AI-powered scheme eligibility checker
 
-## How can I deploy this project?
+## Author
 
-Simply open [Lovable](https://lovable.dev/projects/6cbc541d-ea5a-411f-8592-846e2b3bf17e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Ayush Agrahari
